@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Matuê // 30PRAUM</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MATUÊ // 30PRAUM</h1>
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#trabalho">Discos</a>
+        <a href="#discografia">Prêmios</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content"> 
+        <div class="hero-text">
+            <h2>Matuê</h2>
+            <p>Um dos maiores nomes do trap nacional, cantor, compositor e produtor brasileiro. Reconhecido por popularizar o subgênero no Brasil com um estilo único e psicodélico.</p>
+            <br>
+            <p>Matheus Brasileiro Aguiar, nascido em Fortaleza no dia 11 de outubro de 1993, mais conhecido como Matuê, é um rapper, cantor, compositor e empresário brasileiro. Ficou conhecido com o single "Anos Luz", lançado em 2017 e pelo álbum Máquina do Tempo lançado em 2020. É considerado um dos símbolos do trap brasileiro.
+            Foi o único artista de hip hop em 2023 a ter 10 músicas com mais de 100 milhões de streams nas plataformas digitais.
+            Em setembro de 2024 lançou seu segundo álbum, chamado 333 conquistando com ele a maior estreia de um álbum da história do Spotify Brasil, contando com 16.8 milhões de reproduções nas primeiras 24 horas de lançamento, além de debutar em primeiro lugar no Spotify Global.</p>
+
+        </div>
+        <div class="hero-image">
+            <img src="foto.jfif" alt="Matuê">
+        </div>
+    </div>
+</section>
+
+<section id="trabalho">
+    <h2 class="section-title">Discos</h2>
+    <div class="grid">
+        <div class="album-container hidden" onclick="abrirPopup('mdt')">
+            <div class="album-image">
+                <img src="mdt.jfif" alt="Máquina do Tempo">
+            </div>
+            <div class="album-info"><h3>Máquina do Tempo</h3></div>
+        </div>
+
+        <div class="album-container hidden" onclick="abrirPopup('333')">
+            <div class="album-image">
+                <img src="333.jfif" alt="333">
+            </div>
+            <div class="album-info"><h3>333</h3></div>
+        </div>
+
+        <div class="album-container hidden" onclick="abrirPopup('xtranho')">
+            <div class="album-image">
+                <img src="xtranho.png" alt="Xtranho">
+            </div>
+            <div class="album-info"><h3>Xtranho</h3></div>
+        </div>
+    </div>
+</section>
+
+<div id="popup" class="popup">
+    <div class="popup-conteudo">
+        <span class="fechar" onclick="fecharPopup()">&times;</span>
+        <h2 id="titulo-album"></h2>
+        <div id="conteudo-album"></div>
+    </div>
+</div>
+
+<section id="discografia">
+    <h2 class="section-title hidden">Diferenciais</h2>
+    <div class="grid">
+        <div class="card hidden">Processamento Vocal</div>
+        <div class="card hidden">Produção de Beats</div>
+        <div class="card hidden">Design de Palco</div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2 class="section-title hidden">Redes Oficiais</h2>
+    <div class="social-links-container hidden">
+        <a href="https://www.instagram.com/matue/" target="_blank" class="social-btn instagram">Instagram</a>
+        <a href="https://twitter.com/matue30" target="_blank" class="social-btn twitter">Twitter / X</a>
+        <a href="https://open.spotify.com/artist/7mD70nanHo9979S9YvF996" target="_blank" class="social-btn spotify">Spotify</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 MATUÊ / 30PRAUM — Projeto Acadêmico
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
